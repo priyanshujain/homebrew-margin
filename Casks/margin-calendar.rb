@@ -1,6 +1,6 @@
 cask "margin-calendar" do
-  version "0.0.7"
-  sha256 "2abaa3af34c5772bf9bb8daf1f3f8f91fcb294da1ea9786f437d04f761c9aa03"
+  version "0.0.8"
+  sha256 "42e9716b8b05f245487e7196a3deb7b411d4a38d475e0651c86a2e73d8ba4a9b"
 
   url "https://github.com/priyanshujain/margin/releases/download/calendar-v#{version}/Margin.Calendar_#{version}_universal.dmg",
       verified: "github.com/priyanshujain/margin/"
