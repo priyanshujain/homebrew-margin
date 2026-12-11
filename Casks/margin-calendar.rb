@@ -1,20 +1,21 @@
 cask "margin-calendar" do
-  version "0.0.2"
-  sha256 "a11bb6c2a18eb7a75b893f77b9813f51295d480d969497e07844955c8c0c6bd7"
+  version "0.0.7"
+  sha256 "2abaa3af34c5772bf9bb8daf1f3f8f91fcb294da1ea9786f437d04f761c9aa03"
 
-  url "https://github.com/priyanshujain/margin-calendar/releases/download/v#{version}/Margin.Calendar_#{version}_universal.dmg",
-      verified: "github.com/priyanshujain/margin-calendar/"
+  url "https://github.com/priyanshujain/margin/releases/download/calendar-v#{version}/Margin.Calendar_#{version}_universal.dmg",
+      verified: "github.com/priyanshujain/margin/"
   name "Margin Calendar"
   desc "Keyboard-driven calendar for Google Calendar"
-  homepage "https://github.com/priyanshujain/margin-calendar"
+  homepage "https://github.com/priyanshujain/margin"
 
   livecheck do
-    url :url
-    strategy :github_latest
+    url "https://github.com/priyanshujain/margin"
+    regex(/^calendar-v(\d+(?:\.\d+)+)$/i)
+    strategy :github_releases
   end
 
   auto_updates true
-  depends_on macos: :catalina
+  depends_on :macos
 
   app "Margin Calendar.app"
 

@@ -2,7 +2,7 @@ cask "margin" do
   version "0.1.20"
   sha256 "cc21567e2bd2ad0560134833c461f867f8374a7a6bc47fef3a34e876ba777ee8"
 
-  url "https://github.com/priyanshujain/margin/releases/download/v#{version}/Margin_#{version}_universal.dmg",
+  url "https://github.com/priyanshujain/margin/releases/download/margin-v#{version}/Margin_#{version}_universal.dmg",
       verified: "github.com/priyanshujain/margin/"
   name "Margin"
   desc "Offline writing studio that exports print-ready and ebook files"
@@ -14,7 +14,7 @@ cask "margin" do
   end
 
   auto_updates true
-  depends_on macos: :catalina
+  depends_on :macos
 
   app "Margin.app"
 
