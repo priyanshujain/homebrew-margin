@@ -1,6 +1,6 @@
 cask "margin" do
-  version "0.1.19"
-  sha256 "defa47d1d4dc376a3b47d9234531613b2fd9775493ae9203725fc6f2b1e5f1d9"
+  version "0.1.20"
+  sha256 "cc21567e2bd2ad0560134833c461f867f8374a7a6bc47fef3a34e876ba777ee8"
 
   url "https://github.com/priyanshujain/margin/releases/download/v#{version}/Margin_#{version}_universal.dmg",
       verified: "github.com/priyanshujain/margin/"
